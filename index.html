@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery - Large Cats</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        /* Essential for the rubric: Same height, proportional width */
+        img {
+            height: 300px; /* Set a fixed height */
+            width: auto;   /* Keep width proportional */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Category: Large Cats</h1>
+    <p>A collection of majestic felines from around the world.</p>
+    <hr>
+
+    <div class="gallery">
+        <img src="https://cdn.pixabay.com/photo/2018/06/03/10/37/lion-3450237_1280.jpg" 
+             alt="A male lion resting">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/African_leopard.jpg/1280px-African_leopard.jpg" 
+             alt="A leopard in the wild">
+
+        <img src="https://cdn.pixabay.com/photo/2017/07/24/19/57/tiger-2535882_1280.jpg" 
+             alt="A tiger prowling through grass">
+    </div>
+
+</body>
+</html>
+echo "# Starter-Gallery" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/PavloOniks/Starter-Gallery.git
+git push -u origin main
